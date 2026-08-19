@@ -1,6 +1,6 @@
-# Week 5 — Functions (函式)
+# Week 5: Functions (函式)
 
-> **Course:** 2026 Spring — Object-Oriented Programming (物件導向程式設計)
+> **Course:** 2026 Spring, Object-Oriented Programming (物件導向程式設計)
 
 ---
 
@@ -8,7 +8,7 @@
 
 ### Declaration (宣告)
 
-A **declaration** tells the compiler the function's name, return type, and parameters — but does *not* provide the body.
+A **declaration** tells the compiler the function's name, return type, and parameters, but does *not* provide the body.
 
 ```cpp
 int sum(int a, int b);   // declaration (prototype)
@@ -42,17 +42,17 @@ A function's **signature** consists of its name and the number/types of its para
 
 ---
 
-## 3. DRY — Don't Repeat Yourself
+## 3. DRY: Don't Repeat Yourself
 
 A core software engineering principle:
 
 - **Avoid duplicating logic.** If the same code appears in multiple places, extract it into a function.
-- Reduces bugs — a fix in one place applies everywhere.
+- Reduces bugs: a fix in one place applies everywhere.
 - Makes code easier to read, maintain, and test.
 
 ---
 
-## 4. ODR — One Definition Rule
+## 4. ODR: One Definition Rule
 
 The **One Definition Rule** in C++ states:
 
@@ -74,7 +74,7 @@ constexpr int square(int x)
     return x * x;
 }
 
-int arr[square(5)];  // OK — evaluated at compile time, arr has 25 elements
+int arr[square(5)];  // OK, evaluated at compile time, arr has 25 elements
 ```
 
 ---
@@ -102,7 +102,7 @@ The compiler selects the correct version based on the arguments provided at the 
 ## 7. Name Mangling (名稱修飾)
 
 - **Name mangling** is the mechanism by which the C++ compiler encodes function names along with their parameter types to produce unique symbol names.
-- This is what makes **function overloading** possible — even though two functions share the same source-level name, the mangled names are different.
+- This is what makes **function overloading** possible: even though two functions share the same source-level name, the mangled names are different.
 - Example: `add(int, int)` might be mangled to `_Z3addii`, while `add(double, double)` becomes `_Z3adddd`.
 - Name mangling is **compiler-specific** (GCC, MSVC, Clang each have their own schemes).
 - Use `extern "C"` to disable name mangling when interfacing with C code.
@@ -127,7 +127,7 @@ inline int max(int a, int b)
 ## 9. Operator Overloading (運算子多載)
 
 - C++ allows you to **redefine the behavior of operators** (e.g., `+`, `-`, `<<`) for user-defined types (classes/structs).
-- This is a form of function overloading — operators are essentially functions with special syntax.
+- This is a form of function overloading: operators are essentially functions with special syntax.
 
 ```cpp
 struct Point {
@@ -154,7 +154,7 @@ int scores[5] = {90, 85, 78, 92, 88};
 
 | Concept | One-Liner |
 |---|---|
-| **DRY** | Don't duplicate code — use functions. |
+| **DRY** | Don't duplicate code: use functions. |
 | **ODR** | One definition per entity across the entire program. |
 | **constexpr** | Compute values at compile time. |
 | **Name mangling** | Compiler encodes function signatures into unique symbols for overloading. |
