@@ -1,4 +1,4 @@
-# 物件導向程式設計 — OOP Class Repository
+# 物件導向程式設計: OOP Class Repository
 
 <div align="center">
 
