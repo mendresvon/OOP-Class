@@ -18,7 +18,7 @@ public:
 // ── Derived class: Dog (IS-A Animal) ─────────────────────────────
 class Dog : public Animal {
 private:
-  string breed; // private data — only accessible via getter
+  string breed; // private data: only accessible via getter
 
 public:
   Dog(string n, int a, string b) : Animal(n, a), breed(b) {}

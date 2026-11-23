@@ -15,7 +15,7 @@ int main() {
     Product item;
     item.setPrice(29.99);       // ✅ valid
     item.setPrice(-5.0);        // silently rejected
-    // item.price = -5.0;       // ❌ compile error — private
+    // item.price = -5.0;       // ❌ compile error: private
     return 0;
 }
 

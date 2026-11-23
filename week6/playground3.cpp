@@ -12,7 +12,7 @@ void printByValue(string s) {
 
 // ── By const reference: zero copy, read-only guarantee ─────────
 void printByConstRef(const string& s) {
-    // s += " modified";  // ❌ compile error — const ref is read-only
+    // s += " modified";  // ❌ compile error: const ref is read-only
     cout << "[ConstRef] " << s << endl;
 }
 

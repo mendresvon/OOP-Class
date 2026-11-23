@@ -7,11 +7,11 @@ class Counter {
 public:
   Counter(int v = 0) : val(v) {}
 
-  Counter &operator++() { // prefix  ++x  — return *this
+  Counter &operator++() { // prefix  ++x: return *this
     ++val;
     return *this;
   }
-  Counter operator++(int) { // postfix  x++ — dummy int, return old copy
+  Counter operator++(int) { // postfix  x++: dummy int, return old copy
     Counter old = *this;
     ++val;
     return old;

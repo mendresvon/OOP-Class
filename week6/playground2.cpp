@@ -6,7 +6,7 @@ using namespace std;
 // ── 1. Call by Value (does NOT work for swap) ─────────────────
 void swapValue(int a, int b) {
     int temp = a; a = b; b = temp;
-    // changes are local only — caller sees nothing
+    // changes are local only: caller sees nothing
 }
 
 
