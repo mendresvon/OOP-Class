@@ -1,10 +1,10 @@
 #include <iostream>
 using namespace std;
 
-class Shape { // abstract — cannot instantiate
+class Shape { // abstract: cannot instantiate
 public:
   virtual double area() = 0;      // pure virtual
-  virtual void describe() const { // regular virtual — has a default body
+  virtual void describe() const { // regular virtual: has a default body
     cout << "I am a shape" << endl;
   }
   virtual ~Shape() {}
